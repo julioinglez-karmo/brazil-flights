@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-11-28T12:29:43.899Z",
- "sweepCursor": 0,
+ "updatedAt": "2026-11-28T21:06:55.591Z",
+ "sweepCursor": 4,
  "budget": {
   "month": "2026-11",
-  "callsUsed": 164,
+  "callsUsed": 168,
   "cap": 235
  },
  "pinned": {
@@ -61,7 +61,7 @@
    "currentTs": "2026-11-28T12:29:43.899Z",
    "lastSeen": {
     "offer": {
-     "priceAud2pax": 4774,
+     "priceAud2pax": 6232,
      "validating": "QF",
      "carriers": [
       "QF",
@@ -77,9 +77,9 @@
      "outStops": 2,
      "outDurationMin": 2005
     },
-    "ts": "2026-11-28T12:29:43.899Z",
-    "depDate": "2027-02-06",
-    "retDate": "2027-03-14"
+    "ts": "2026-11-28T21:06:55.591Z",
+    "depDate": "2027-02-01",
+    "retDate": "2027-03-18"
    }
   },
   "viaSyd": {
