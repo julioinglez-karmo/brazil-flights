@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-11-29T12:43:33.539Z",
- "sweepCursor": 4,
+ "updatedAt": "2026-11-29T21:23:38.921Z",
+ "sweepCursor": 8,
  "budget": {
   "month": "2026-11",
-  "callsUsed": 170,
+  "callsUsed": 174,
   "cap": 235
  },
  "pinned": {
@@ -61,7 +61,7 @@
    "currentTs": "2026-11-29T12:43:33.539Z",
    "lastSeen": {
     "offer": {
-     "priceAud2pax": 4774,
+     "priceAud2pax": 4786,
      "validating": "QF",
      "carriers": [
       "QF",
@@ -75,10 +75,10 @@
      ],
      "backRoute": [],
      "outStops": 2,
-     "outDurationMin": 2005
+     "outDurationMin": 1460
     },
-    "ts": "2026-11-29T12:43:33.539Z",
-    "depDate": "2027-02-06",
+    "ts": "2026-11-29T21:23:38.921Z",
+    "depDate": "2027-02-05",
     "retDate": "2027-03-14"
    }
   },
@@ -89,7 +89,7 @@
    "currentTs": "2026-11-29T12:43:33.539Z",
    "lastSeen": {
     "offer": {
-     "priceAud2pax": 5924,
+     "priceAud2pax": 4824,
      "validating": "QF",
      "carriers": [
       "QF",
@@ -103,21 +103,21 @@
      ],
      "backRoute": [],
      "outStops": 2,
-     "outDurationMin": 2160
+     "outDurationMin": 1425
     },
-    "ts": "2026-11-27T22:10:18.603Z",
-    "depDate": "2027-02-27",
-    "retDate": "2027-03-29"
+    "ts": "2026-11-29T21:23:38.921Z",
+    "depDate": "2027-02-05",
+    "retDate": "2027-03-14"
    }
   }
  },
  "bestInWindow": {
   "CWB": {
-   "priceAud2pax": 4774,
-   "depDate": "2027-02-06",
-   "retDate": "2027-03-14",
-   "tripDays": 36,
-   "ts": "2026-11-29T12:43:33.539Z"
+   "priceAud2pax": 4735,
+   "depDate": "2027-02-05",
+   "retDate": "2027-03-07",
+   "tripDays": 30,
+   "ts": "2026-11-29T21:23:38.921Z"
   }
  },
  "allTimeLow": {
