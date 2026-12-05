@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-04T21:31:49.395Z",
+ "updatedAt": "2026-12-05T03:11:03.710Z",
  "sweepCursor": 24,
  "budget": {
   "month": "2026-12",
-  "callsUsed": 20,
+  "callsUsed": 21,
   "cap": 235
  },
  "pinned": {
   "CWB": {
-   "ts": "2026-12-03T21:13:49.269Z",
+   "ts": "2026-12-05T03:11:03.710Z",
    "depDate": "2027-02-06",
    "retDate": "2027-03-14",
    "cheapest": {
@@ -26,14 +26,14 @@
     ],
     "backRoute": [],
     "outStops": 2,
-    "outDurationMin": 2125
+    "outDurationMin": 2005
    },
    "cheapestLatam": null
   }
  },
  "deltas": {
   "CWB": {
-   "vsYesterdayAud": 0,
+   "vsYesterdayAud": null,
    "vs7dAud": 1037
   }
  },
@@ -56,12 +56,12 @@
     ],
     "backRoute": [],
     "outStops": 2,
-    "outDurationMin": 2125
+    "outDurationMin": 2005
    },
-   "currentTs": "2026-12-03T21:13:49.269Z",
+   "currentTs": "2026-12-05T03:11:03.710Z",
    "lastSeen": {
     "offer": {
-     "priceAud2pax": 6237,
+     "priceAud2pax": 5811,
      "validating": "QF",
      "carriers": [
       "QF",
@@ -77,16 +77,16 @@
      "outStops": 2,
      "outDurationMin": 2005
     },
-    "ts": "2026-12-04T21:31:49.395Z",
-    "depDate": "2027-02-15",
-    "retDate": "2027-03-24"
+    "ts": "2026-12-05T03:11:03.710Z",
+    "depDate": "2027-02-06",
+    "retDate": "2027-03-14"
    }
   },
   "viaSyd": {
    "label": "via Sydney",
    "role": "watch",
    "current": null,
-   "currentTs": "2026-12-03T21:13:49.269Z",
+   "currentTs": "2026-12-05T03:11:03.710Z",
    "lastSeen": {
     "offer": {
      "priceAud2pax": 6035,
