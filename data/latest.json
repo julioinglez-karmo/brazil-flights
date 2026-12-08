@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-07T14:21:01.440Z",
- "sweepCursor": 0,
+ "updatedAt": "2026-12-08T03:03:51.961Z",
+ "sweepCursor": 4,
  "budget": {
   "month": "2026-12",
-  "callsUsed": 34,
+  "callsUsed": 38,
   "cap": 235
  },
  "pinned": {
@@ -33,8 +33,8 @@
  },
  "deltas": {
   "CWB": {
-   "vsYesterdayAud": 2,
-   "vs7dAud": 536
+   "vsYesterdayAud": 58,
+   "vs7dAud": 14
   }
  },
  "routes": {
@@ -61,7 +61,7 @@
    "currentTs": "2026-12-07T14:21:01.440Z",
    "lastSeen": {
     "offer": {
-     "priceAud2pax": 5869,
+     "priceAud2pax": 6185,
      "validating": "QF",
      "carriers": [
       "QF",
@@ -75,11 +75,11 @@
      ],
      "backRoute": [],
      "outStops": 2,
-     "outDurationMin": 2005
+     "outDurationMin": 2190
     },
-    "ts": "2026-12-07T14:21:01.440Z",
-    "depDate": "2027-02-06",
-    "retDate": "2027-03-14"
+    "ts": "2026-12-08T03:03:51.961Z",
+    "depDate": "2027-02-01",
+    "retDate": "2027-03-18"
    }
   },
   "viaSyd": {
