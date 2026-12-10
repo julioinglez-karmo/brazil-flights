@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-10T04:20:20.998Z",
+ "updatedAt": "2026-12-10T18:59:47.706Z",
  "sweepCursor": 12,
  "budget": {
   "month": "2026-12",
-  "callsUsed": 50,
+  "callsUsed": 51,
   "cap": 235
  },
  "pinned": {
   "CWB": {
-   "ts": "2026-12-10T00:24:30.755Z",
+   "ts": "2026-12-10T18:59:47.706Z",
    "depDate": "2027-02-06",
    "retDate": "2027-03-14",
    "cheapest": {
-    "priceAud2pax": 5961,
+    "priceAud2pax": 5900,
     "validating": "QF",
     "carriers": [
      "QF",
@@ -34,8 +34,8 @@
  },
  "deltas": {
   "CWB": {
-   "vsYesterdayAud": 1,
-   "vs7dAud": 150
+   "vsYesterdayAud": -60,
+   "vs7dAud": 89
   }
  },
  "routes": {
@@ -43,7 +43,7 @@
    "label": "via Melbourne",
    "role": "primary",
    "current": {
-    "priceAud2pax": 6119,
+    "priceAud2pax": 6059,
     "validating": "QF",
     "carriers": [
      "QF",
@@ -59,10 +59,10 @@
     "outStops": 2,
     "outDurationMin": 2005
    },
-   "currentTs": "2026-12-10T00:24:30.755Z",
+   "currentTs": "2026-12-10T18:59:47.706Z",
    "lastSeen": {
     "offer": {
-     "priceAud2pax": 7378,
+     "priceAud2pax": 6059,
      "validating": "QF",
      "carriers": [
       "QF",
@@ -76,18 +76,18 @@
      ],
      "backRoute": [],
      "outStops": 2,
-     "outDurationMin": 1340
+     "outDurationMin": 2005
     },
-    "ts": "2026-12-10T04:20:20.998Z",
-    "depDate": "2027-02-07",
-    "retDate": "2027-03-24"
+    "ts": "2026-12-10T18:59:47.706Z",
+    "depDate": "2027-02-06",
+    "retDate": "2027-03-14"
    }
   },
   "viaSyd": {
    "label": "via Sydney",
    "role": "watch",
    "current": null,
-   "currentTs": "2026-12-10T00:24:30.755Z",
+   "currentTs": "2026-12-10T18:59:47.706Z",
    "lastSeen": {
     "offer": {
      "priceAud2pax": 6544,
